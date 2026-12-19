@@ -1,5 +1,5 @@
 {
-  "name": "New Super Mario Bros. U",
+  "name": "New-Super-Mario-Bros.-U",
   "icon": "YOUR_ICON",
   "titleIds": [
      "0005000010101D00",
@@ -13,7 +13,7 @@
       "type": "mod",
       "version": "1.0.0",
       "author": "Hainox",
-      "description": "New Super Mario Bros. U mod.",
+      "description": "New-Super-Mario-Bros.-U mod.",
       "thumbnail": "https://github.com/hainox10-maker/New-Super-Mario-Bros.-U-But-I-Made-A-Mod-Because-I-Was-Bored-Coffee-Shop-Repository/blob/main/games/New%20Super%20Mario%20Bros.%20U/mods/NSMBUBIMAMBIWB/thumbnail.png?raw=true",
       "screenshots": [],
       "download": "https://github.com/hainox10-maker/New-Super-Mario-Bros.-U-But-I-Made-A-Mod-Because-I-Was-Bored-Coffee-Shop-Repository/releases/download/NSMBUBIMAMBIWB-v1.0.0/NSMBUBIMAMBIWB.zip",
@@ -22,7 +22,7 @@
       "tags": ["gameplay"],
       "fileSize": 1132805050,
       "requirements": [],
-      "changelog": "1.0.0 - Initial release"
+      "changelog": "1.0.0 - Initial-release"
     }
   ]
 }
