@@ -1,1 +1,17 @@
-
+{
+  "id": "NSMBUBIMAMBIWB",
+  "name": "NSMBUBIMAMBIWB",
+  "type": "mod",
+  "version": "1.0.0",
+  "author": "Hainox",
+  "description": "New Super Mario Bros. U mod.",
+  "thumbnail": "",
+  "screenshots": [],
+  "download": "",
+  "releaseDate": "2026-12-19",
+  "license": "Unknown",
+  "tags": ["gameplay"],
+  "fileSize": 0,
+  "requirements": [],
+  "changelog": "1.0.0 - Initial release"
+}
